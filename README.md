@@ -64,6 +64,23 @@ powershell -ExecutionPolicy Bypass -File .\build_setup.ps1
 
 ---
 
+## Installer Return Codes
+
+`win_island_setup.exe` returns standard Windows exit codes:
+
+| Return Code | Meaning |
+| --- | --- |
+| `0` | Success (installation or uninstallation completed cleanly, or window closed normally) |
+| `1` / Non-zero `HRESULT` | Failure (file I/O, permission, or Windows API error during setup) |
+
+---
+
+## Privacy Policy
+
+Win Island runs locally on-device with zero telemetry or data collection. Read the full [Privacy Policy](PRIVACY.md).
+
+---
+
 ## Creator & Links
 
 - **Website**: [by Gradient Labs.](https://gradientlabs-page.vercel.app/)
